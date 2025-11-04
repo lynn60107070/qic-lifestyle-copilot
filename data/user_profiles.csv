@@ -1,0 +1,2 @@
+user_id,home_area,work_area,has_vehicle,has_family,language,loyalty_tier,history
+u1,Al Sadd,West Bay,true,true,en,Silver,"clinic:c1|parking:p1|garage:g1|event:e1"

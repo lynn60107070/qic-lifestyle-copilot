@@ -1,0 +1,9 @@
+id,category,name,area,hours,price_band,family_friendly,lat,lng,tags,desc
+c1,clinic,Doha Family Clinic,West Bay,09:00-21:00,$$,true,25.327,51.530,"clinic,health,family","GP + pediatrics, Arabic/English"
+g1,garage,Al Saad Auto,Al Sadd,08:00-20:00,$$,false,25.285,51.507,"garage,renewal,vehicle","Inspection + renewal assistance"
+p1,parking,Lusail Marina Parking,Lusail,00:00-24:00,$,true,25.414,51.538,"parking,evening,events","Easy evening access near marina"
+e1,event,MIA Park Movie Night,Corniche,18:00-22:00,$,true,25.294,51.539,"family,outdoor,evening","Weekly outdoor movie screening"
+c2,clinic,Al Sadd Medical Center,Al Sadd,08:00-22:00,$$,true,25.285,51.507,"clinic,health,checkup","Multi-specialty, evening hours"
+g2,garage,Lusail Auto Service,Lusail,08:00-18:00,$$,false,25.414,51.538,"garage,renewal,vehicle","Vehicle renewal & wash"
+p2,parking,City Center Parking,West Bay,00:00-24:00,$,true,25.327,51.530,"parking,shopping,events","Connected to City Center mall"
+e2,event,QIC Family Day,Katara,17:00-21:00,$,true,25.332,51.521,"family,outdoor,weekend","Weekend event with kids activities"

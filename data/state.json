@@ -1,0 +1,1 @@
+{"USERS": {"u1": {"home_area": "Al Sadd", "work_area": "West Bay", "has_vehicle": true, "has_family": true, "language": "en", "loyalty_points": 170, "history": ["clinic:c1", "parking:p1", "garage:g1", "event:e1"]}}, "LOYALTY_LEDGER": {"u1": [[1762266970.1496067, 25, "booking"], [1762268223.1337514, 25, "booking"]]}}

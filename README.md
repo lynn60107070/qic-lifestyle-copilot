@@ -1,1 +1,0 @@
-# qic-lifestyle-copilot
